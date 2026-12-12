@@ -1,0 +1,5 @@
+site,name,type,osm_class,posted_limit_kmh,aadt_veh_day,mu_low_substandard
+M39,M39 Almaty-Bishkek-Shakhrisabz-Termez (km 820-821),highway,trunk,80,51399,0.26
+TKAD,Tashkent Ring Road TKAD (km 3-4),ring road,trunk,60,46330,0.28
+Sarikul,Sarikul Street (Mirabad district),urban street,secondary,60,4892,0.25
+YorqinHayot,Yorqin Hayot Street (Yangihayot district),urban street,living_street,60,2366,0.26

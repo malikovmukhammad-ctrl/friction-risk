@@ -1,0 +1,9 @@
+site,mu,v_kmh,s_braking_model,s_braking_reported
+M39,0.26,67,67.9,68
+M39,0.39,67,45.3,45
+TKAD,0.28,52,38.0,38
+TKAD,0.48,52,22.2,22
+Sarikul,0.25,36,20.4,20
+Sarikul,0.51,36,10.0,10
+YorqinHayot,0.26,47,33.4,33
+YorqinHayot,0.43,47,20.2,20
