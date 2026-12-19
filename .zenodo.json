@@ -1,0 +1,13 @@
+{
+  "title": "friction-risk: Open Monte Carlo tool for probabilistic assessment of stopping-distance deficits from measured pavement friction profiles",
+  "upload_type": "software",
+  "description": "Python tool, input data and outputs for the paper \"Probabilistic Assessment of Stopping-Distance Deficits from Measured Pavement Friction Profiles: An Open Monte Carlo Tool Applied to Roads in Tashkent\". It converts friction profiles measured every 20 m (IKSp-2M) and spot-speed distributions into segment-level probabilities of a stopping-distance deficit, safe speeds and required friction for four roads in Tashkent, Uzbekistan.",
+  "creators": [
+    {"name": "Malikov, Mukhammad", "affiliation": "Tashkent State Transport University", "orcid": "0000-0002-2175-6240"},
+    {"name": "Eshkuvvatov, Ulugbek", "affiliation": "Termez State University of Engineering and Agrotechnology", "orcid": "0000-0002-6129-2583"},
+    {"name": "Babaskin, Yuri", "affiliation": "Belarusian National Technical University", "orcid": "0000-0003-0699-5697"}
+  ],
+  "keywords": ["Pavement Friction", "Stopping Sight Distance", "Monte Carlo Simulation", "Reliability Analysis", "Road Safety", "Skid Resistance", "Speed Distribution", "Road Asset Management"],
+  "license": "MIT",
+  "language": "eng"
+}
