@@ -6,6 +6,17 @@ Measured Pavement Friction Profiles".
     pip install numpy pandas matplotlib
     python friction_risk.py        # writes out/segments.csv, sites_summary.csv, sensitivity.csv, verification.csv
     python make_figures.py         # writes the 300-dpi figures to out/
+    python review_analyses.py      # analyses added in revision (run after friction_risk.py)
+
+`review_analyses.py` writes to out/:
+- autocorrelation.csv - lag-k autocorrelation of the friction profiles (20 m spacing)
+- ci_block_bootstrap.csv - 95% CI of the site mean probability, independent vs moving-block bootstrap (100 m / 200 m blocks)
+- mu_required_sens.csv - required friction for target probabilities of 1, 5 and 10% under alternative reaction-time medians (0.8/1.1/1.5 s) and friction errors (0/0.02/0.04)
+- convergence.csv - probability and Monte Carlo standard error vs number of samples N
+- mc_error.csv - Monte Carlo standard error at the profile maximum and at the substandard friction
+
+All scripts use the fixed seed 2026 and N = 200,000. The deficit probability is the probability that the
+kinematic stopping distance exceeds the AASHTO stopping sight distance at V85 (a theoretical reference distance).
 
 Inputs (data/):
 - friction_profiles.csv - friction coefficient every 20 m (IKSp-2M), one column per site
