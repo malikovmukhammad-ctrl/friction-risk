@@ -1,0 +1,5 @@
+site,n_vehicles,p_mean_pct,lo_pct,hi_pct
+M39,1000,1.514,1.166,1.885
+TKAD,1000,0.468,0.335,0.584
+Sarikul,1000,0.968,0.652,1.238
+YorqinHayot,1000,0.253,0.19,0.321

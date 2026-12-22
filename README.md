@@ -7,6 +7,7 @@ Measured Pavement Friction Profiles".
     python friction_risk.py        # writes out/segments.csv, sites_summary.csv, sensitivity.csv, verification.csv
     python make_figures.py         # writes the 300-dpi figures to out/
     python review_analyses.py      # analyses added in revision (run after friction_risk.py)
+    python speed_uncertainty.py    # multinomial resampling of the speed-class shares (1,000 vehicles per site)
 
 `review_analyses.py` writes to out/:
 - autocorrelation.csv - lag-k autocorrelation of the friction profiles (20 m spacing)
