@@ -146,7 +146,7 @@ def run(n=200_000, seed=2026, data=os.path.join(HERE, "data"), out=os.path.join(
             share_over_limit=round(float(np.mean(v > s["posted_limit_kmh"])), 3),
             ssd_limit_m=round(ssd_aashto(s["posted_limit_kmh"]), 1),
             p_mean_limit_ref=round(float(np.mean([p_deficit(m, v, t, ssd_aashto(s["posted_limit_kmh"]), rng)[0]
-                                                  for m in mu_prof])), 4),
+                                                  for m in mu_prof])), 6),
             mc_se_max=round(np.sqrt(p_seg.max() * (1 - p_seg.max()) / n), 5)))
     seg = pd.DataFrame(seg_rows)
     summ = pd.DataFrame(site_rows)
